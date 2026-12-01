@@ -15,7 +15,7 @@ To set up the development environment with Docker, follow these steps:
 2. Clone the repository.
 3. Navigate to the project root.
 4. Run `docker compose up` to start the development environment.
-5. You will get a ready to use WordPress installation on `http://localhost:8000` with the plugin installed.
+5. You will get a ready to use WordPress installation on `http://localhost:8000` with the plugin installed. WooCommerce is not preinstalled: install and activate WooCommerce, then activate the plugin.
 
 ## Contributing
 We welcome contributions to improve this plugin. To contribute, please follow these steps:
