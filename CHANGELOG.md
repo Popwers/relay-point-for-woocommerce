@@ -1,3 +1,11 @@
+## [2.0.7](https://github.com/Popwers/relay-point-for-woocommerce/compare/v2.0.6...v2.0.7) (2026-12-01)
+
+
+### Bug Fixes
+
+* **i18n:** bring the French translation in line with the code ([#7](https://github.com/Popwers/relay-point-for-woocommerce/issues/7)) ([12f4344](https://github.com/Popwers/relay-point-for-woocommerce/commit/12f4344ee5590203cba213c17b7cbe3a05b22fcd))
+* **i18n:** name the French translation after the plugin text domain ([#6](https://github.com/Popwers/relay-point-for-woocommerce/issues/6)) ([5171bf8](https://github.com/Popwers/relay-point-for-woocommerce/commit/5171bf8edb6eff76847b2150e5394612a1a52667))
+
 # Changelog
 
 All notable changes to this project will be documented in this file.
