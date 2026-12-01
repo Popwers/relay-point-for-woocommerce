@@ -2,7 +2,7 @@
 Tags: WooCommerce, Shipping
 Requires at least: 4.7
 Tested up to: 7.1
-Stable tag: 2.0.2
+Stable tag: 2.0.6
 Requires PHP: 7.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -28,8 +28,6 @@ Contributions to the enhancement of this plugin are welcome. Visit the [GitHub r
 
 == Changelog ==
 
-= v1.0.0 =
-
 = v2.0.0 =
 
 * Now you can set the minimum order amount to qualify for free shipping at each point.
@@ -41,3 +39,19 @@ Contributions to the enhancement of this plugin are welcome. Visit the [GitHub r
 = v2.0.2 =
 
 * Update informations and translations.
+
+= v2.0.3 =
+
+* Tested up to WordPress 6.5.
+
+= v2.0.4 =
+
+* Tested up to WordPress 6.6.
+
+= v2.0.5 =
+
+* Same as 2.0.4, published again with no changes.
+
+= v2.0.6 =
+
+* Add a short description to the plugin page.

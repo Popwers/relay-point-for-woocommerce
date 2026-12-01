@@ -2,7 +2,7 @@
 /*
  * Plugin Name: Relay Point for WooCommerce
  * Description: Manually create relay points on WooCommerce and display them in an improved selection format.
- * Version: 2.0.2
+ * Version: 2.0.6
  * Tags: WooCommerce, Shipping
  * Author: Lionel Bataille
  * Author URI: mailto:lionel.bataille@hotmail.com
