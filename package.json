@@ -2,6 +2,7 @@
   "name": "relay-point-for-woocommerce-release",
   "version": "0.0.0",
   "private": true,
+  "license": "GPL-2.0-or-later",
   "release": {
     "branches": [
       "main"
@@ -18,11 +19,19 @@
         }
       ],
       [
+        "@semantic-release/exec",
+        {
+          "prepareCmd": "scripts/stamp-version.sh ${nextRelease.version}"
+        }
+      ],
+      [
         "@semantic-release/git",
         {
           "assets": [
             "CHANGELOG.md",
-            "package.json"
+            "package.json",
+            "src/woo_relay_shipping.php",
+            "src/readme.txt"
           ],
           "message": "chore(release): ${nextRelease.version} [skip ci]"
         }
