@@ -30,7 +30,7 @@ We welcome contributions to improve this plugin. To contribute, please follow th
 If you encounter any bugs or have suggestions, please [open an issue](https://github.com/Popwers/relay-point-for-woocommerce/issues).
 
 ## License
-This project is licensed under the [GPL-2.0 License](https://www.gnu.org/licenses/gpl-2.0.html). See the [LICENSE](LICENSE) file for more details.
+This project is licensed under the [GPLv2 or later license](https://www.gnu.org/licenses/gpl-2.0.html). See the [LICENSE](LICENSE) file for more details.
 
 ## Contact
 For any inquiries or feedback, feel free to reach out to me at [lionel.bataille@mystudio.digital](mailto:lionel.bataille@mystudio.digital).

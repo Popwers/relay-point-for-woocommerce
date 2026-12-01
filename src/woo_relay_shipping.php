@@ -6,7 +6,7 @@
  * Tags: WooCommerce, Shipping
  * Author: Lionel Bataille
  * Author URI: mailto:lionel.bataille@hotmail.com
- * License: GPL2
+ * License: GPLv2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: relay-point-for-woocommerce
  * Domain Path: /languages
